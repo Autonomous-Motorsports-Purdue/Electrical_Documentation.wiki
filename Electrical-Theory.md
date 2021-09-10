@@ -34,6 +34,8 @@ PCB:
 
 ![level shifter](img/pcb/LevelShifter.png)
 
+[[/img/pcb/LevelShifter.png|level shifter]]
+
 This circuit takes in the 0 to 3 volts PWM signal from the TI (for servo steering motor) and scales it to a 0 to 12 volt signal.  This is because the servo motor needs 12 volts to operate.
 
 ![all level shifters](img/pcb/AllLevelShifters.png))
