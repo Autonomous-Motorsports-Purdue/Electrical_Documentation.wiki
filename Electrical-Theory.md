@@ -32,16 +32,15 @@ PCB Theory
 PCB:
 ----
 
-![level shifter](img/pcb/LevelShifter.png)
+![level shifter](images/LevelShifter.png)
 
-[[img/pcb/LevelShifter.png]]
 
 This circuit takes in the 0 to 3 volts PWM signal from the TI (for servo steering motor) and scales it to a 0 to 12 volt signal.  This is because the servo motor needs 12 volts to operate.
 
-![all level shifters](img/pcb/AllLevelShifters.png))
+![all level shifters](images/AllLevelShifters.png))
 
 These are all transistors (switches) that are used to set the motor voltages to set it to the proper mode.  Some are active high signals and some are active low.  This is the reason for the inclusion/exclusion of a pullup resistor (resistor connected to Vdd i.e. 12V).  The signals are sent in from the TI to the gates of these transistors to either short the output signal to ground (active low) or pull up the output to 12 volts (active high)
 
-![state machine](img/pcb/Amplifier.png)
+![state machine](images/Amplifier.png)
 
 This is a simple amplifier circuit that will scale the TI DAC values (0 to 3 volts) up to the 0 to 12 volts needed for the motor.  Note that the gain of this amplifier is 10 / 3.
