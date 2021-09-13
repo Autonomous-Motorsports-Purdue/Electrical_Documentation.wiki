@@ -57,4 +57,4 @@ Either of the USB ports can be used for programming the board, though it is reco
 
 # More
 This page is a shortened version of Arduino's official Due product listing. More info and the official listing can be found [here](https://store-usa.arduino.cc/products/arduino-due).
-To set up your computer with the Due or for more setup information go [here](https://github.com/Autonomous-Motorsports-Purdue/AMP_MCUv1/wiki/Getting-Started-With-the-Due).
+To set up your computer with the Due or for more setup information go [here](https://github.com/Autonomous-Motorsports-Purdue/Electrical_Documentation/wiki/Getting-Started-With-the-Due).
