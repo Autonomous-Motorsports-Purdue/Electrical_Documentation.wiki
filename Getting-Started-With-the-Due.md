@@ -45,9 +45,9 @@ If you are using the Arduino IDE version 1.6.2 or newer you need to install the 
 
 -   If you are prompted with a warning dialog about not passing Windows Logo testing, click "Continue Anyway".
 
--   Windows now will take over the driver installation.![Win7DueInstall 3]
+-   Windows now will take over the driver installation.
 
-(https://www.arduino.cc/wiki/static/8d7aab59c37009e5e47c65f1d0bbd8e9/5a190/Win7DueInstall_3.png "Win7DueInstall 3")
+![Win7DueInstall 3](https://www.arduino.cc/wiki/static/8d7aab59c37009e5e47c65f1d0bbd8e9/5a190/Win7DueInstall_3.png "Win7DueInstall 3")
 
 -   You have installed the driver on your computer. In the Device Manager, you should now see a port listing similar to "Arduino Due Programming Port (COM4)".
 
