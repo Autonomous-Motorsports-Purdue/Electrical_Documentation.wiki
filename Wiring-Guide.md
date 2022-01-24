@@ -4,7 +4,7 @@ Wiring Guide
 Signals grouped by physical connectors
 
 ### Key Switch Connector (KS CONN)
-connector type: 2 pin
+connector type: [2 pin](https://www.digikey.com/en/products/detail/amphenol-sine-systems-corp/ATM2PS-CKIT/4415026)
 | CONN pin # | description             | MC pin number    |
 | ---------- | ----------------------- | ---------------- |
 | 1          | to 48V through 15A fuse | n/a (term block) |
@@ -12,7 +12,7 @@ connector type: 2 pin
 ___
 
 ### Contactor Connector (Contact CONN)
-connector type: 2 pin
+connector type: [2 pin](https://www.digikey.com/en/products/detail/amphenol-sine-systems-corp/ATM2PS-CKIT/4415026)
 | CONN pin # | description         | MC pin number |
 | ---------- | ------------------- | ------------- |
 | 1          | output supply (48V) | 4             |
@@ -21,7 +21,7 @@ connector type: 2 pin
 ___
 
 ### PCB Connector (PCB CONN)
-connector type: 12 pin 
+connector type: [12 pin](https://www.digikey.com/en/products/detail/amphenol-sine-systems-corp/ATM12PS-CKIT/4415031)
 | CONN pin # | description | MC pin number    |
 | ---------- | ----------- | ---------------- |
 | 3          | FWD         | 18               |
