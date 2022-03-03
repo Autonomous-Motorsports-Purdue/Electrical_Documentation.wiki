@@ -30,6 +30,15 @@ connector type: [12 pin](https://www.digikey.com/en/products/detail/amphenol-sin
 | 8          | REV         | 30               |
 | 12         | GND         | n/a (term block) |
 
+### PCB Connector (PCB CONN)
+connector type: [4 pin]()
+| CONN pin # | description | MC pin number    |
+| ---------- | ----------- | ---------------- |
+| 3          | FWD         | 18               |
+| 10         | FS1         | 19               |
+| 11         | Throttle    | 22               |
+| 8          | REV         | 30               |
+
 ### Motor Connector (Motor CONN)
 connector type: [8 pin](https://github.com/Autonomous-Motorsports-Purdue/Electrical_Documentation/blob/master/Datasheets/Motor/ME1117drawing_MOTOR.pdf)
 
