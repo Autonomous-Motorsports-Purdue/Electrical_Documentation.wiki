@@ -34,10 +34,10 @@ connector type: [12 pin](https://www.digikey.com/en/products/detail/amphenol-sin
 connector type: [4 pin]()
 | CONN pin # | description | MC pin number    |
 | ---------- | ----------- | ---------------- |
-| 3          | FWD         | 18               |
-| 10         | FS1         | 19               |
-| 11         | Throttle    | 22               |
-| 8          | REV         | 30               |
+| 1          | FWD         | 18               |
+| 2          | FS1         | 19               |
+| 3          | Throttle    | 22               |
+| 4          | REV         | 30               |
 
 ### Motor Connector (Motor CONN)
 connector type: [8 pin](https://github.com/Autonomous-Motorsports-Purdue/Electrical_Documentation/blob/master/Datasheets/Motor/ME1117drawing_MOTOR.pdf)
