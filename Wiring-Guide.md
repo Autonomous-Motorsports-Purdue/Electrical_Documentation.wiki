@@ -30,7 +30,7 @@ connector type: [12 pin](https://www.digikey.com/en/products/detail/amphenol-sin
 | 8          | REV         | 30               |
 | 12         | GND         | n/a (term block) |
 
-### PCB Connector (PCB CONN)
+### PCB Connector (PCB CONN) (New 2022-03-01)
 connector type: [4 pin]()
 | CONN pin # | description | MC pin number    |
 | ---------- | ----------- | ---------------- |
