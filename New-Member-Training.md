@@ -51,7 +51,7 @@ Get creative with this.  If you think that it would be easier to format the seri
 
 # Hardware  
 - Download Kicad:   
-  - http://kicad-pcb.org/download/windows/
+  - https://www.kicad.org/download/
 - Follow Getting to Blinky Tutorial:   
   - [Getting to Blinky](https://www.youtube.com/watch?v=BVhWh3AsXQs&list=PLy2022BX6EspFAKBCgRuEuzapuz_4aJCn)
 - Submit Files to Manufacturer for Quote:   
