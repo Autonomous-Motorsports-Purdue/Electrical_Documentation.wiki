@@ -21,16 +21,6 @@ connector type: [2 pin](https://www.digikey.com/en/products/detail/amphenol-sine
 ___
 
 ### PCB Connector (PCB CONN)
-connector type: [12 pin](https://www.digikey.com/en/products/detail/amphenol-sine-systems-corp/ATM12PS-CKIT/4415031)
-| CONN pin # | description | MC pin number    |
-| ---------- | ----------- | ---------------- |
-| 3          | FWD         | 18               |
-| 10         | FS1         | 19               |
-| 11         | Throttle    | 22               |
-| 8          | REV         | 30               |
-| 12         | GND         | n/a (term block) |
-
-### PCB Connector (PCB CONN) (New 2022-03-01)
 connector type: [4 pin]()
 | CONN pin # | description | MC pin number    |
 | ---------- | ----------- | ---------------- |
@@ -39,9 +29,10 @@ connector type: [4 pin]()
 | 3          | Throttle    | 22               |
 | 4          | REV         | 30               |
 
+---
+
 ### Motor Connector (Motor CONN)
 connector type: [8 pin](https://github.com/Autonomous-Motorsports-Purdue/Electrical_Documentation/blob/master/Datasheets/Motor/ME1117drawing_MOTOR.pdf)
-
 
 | CONN pin # | description            | MC pin number    |
 | ---------- | ---------------------- | ---------------- |
@@ -49,9 +40,11 @@ connector type: [8 pin](https://github.com/Autonomous-Motorsports-Purdue/Electri
 | b          | cos                    | 35               |
 | c          | motor power supply (-) | n/a (term block) |
 | e          | encoder power supply   | 26               |
-| f          | f shorted with g       | n/a              |
-| g          | g shorted with f       | n/a              |
+| f          | shorted to GND (c,f,g) | n/a              |
+| g          | shorted to GND (c,f,g) | n/a              |
 | h          | thermistor             | 33               |
+
+---
 
 ### Sevcon Motor Controller Connector (Sevcon CONN)
 conntector type: 35 pin
