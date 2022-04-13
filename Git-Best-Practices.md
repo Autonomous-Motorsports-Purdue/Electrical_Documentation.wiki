@@ -1,5 +1,5 @@
 # Branching
-- The very first thing you should do when you want to make changes to files in one of the GitHub repos is to create a feature or user branch where you will do all of your work
+- The very first thing you should do when you want to make changes to files in one of the GitHub repos is to create a feature branch where you will do all of your work
 - You can create a branch either on the GitHub website, GitHub Desktop, or with Git Bash.
 - The branch name should be descriptive of the feature you're adding or have the following syntax: [name]Dev e.g. loganDev
 # Commits & Pushing
