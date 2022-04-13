@@ -2,6 +2,9 @@
 
 The MCU and Jetson are connected via a USB serial connection which is used to send packets of data back and forth between the two devices. The Jetson is responsible for calculating the values to be sent to the motor, steering, brake, etc. This control data is contained in this packet and each byte of the packet is a specific instruction to the MCU. The structure of the packet is laid out below. 
 
+- [Serial Explained](https://learn.sparkfun.com/tutorials/serial-communication/all#:~:text=An%208%2Dbit%20data%20bus,one%20bit%20every%20clock%20pulse).
+- [Error Handling Techniques](https://en.wikibooks.org/wiki/Serial_Programming/Error_Correction_Methods)
+
 # Packet Structure
 
 | Packet Structure | Binary                       | Hex        | Decimal     |
