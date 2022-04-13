@@ -3,17 +3,6 @@ Electrical Theory Overview
 
 #### This document is the aggregated electrical theory knowledge relating to the kart
 
-MCU
----
-
-### Serial
-
-- [Serial Explained](https://learn.sparkfun.com/tutorials/serial-communication/all#:~:text=An%208%2Dbit%20data%20bus,one%20bit%20every%20clock%20pulse).
-
-- Error Detection/Handling
-
-    - [Error Handling Techniques](https://en.wikibooks.org/wiki/Serial_Programming/Error_Correction_Methods)
-
 PCB
 ---
 
