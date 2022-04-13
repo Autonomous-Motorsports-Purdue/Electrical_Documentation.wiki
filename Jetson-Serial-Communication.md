@@ -1,6 +1,6 @@
 # Overview
 
-The Arduino and Jetson are connected via a USB serial connection which is used to send packets of data back and forth between the two devices. The Jetson is responsible for calculating the values to be sent to the motor, steering, brake, etc. This control data is contained in this packet and each byte of the packet is a specific instruction to the Arduino. The structure of the packet is laid out below. 
+The MCU and Jetson are connected via a USB serial connection which is used to send packets of data back and forth between the two devices. The Jetson is responsible for calculating the values to be sent to the motor, steering, brake, etc. This control data is contained in this packet and each byte of the packet is a specific instruction to the MCU. The structure of the packet is laid out below. 
 
 # Packet Structure
 
@@ -19,7 +19,7 @@ The Arduino and Jetson are connected via a USB serial connection which is used t
 
 The start byte will always be 2
 
-The kart mode enumerates from f0 - f2 which sets the kart to enable, drive, and kill states respectively.
+The kart mode enumerates from f0 - f2 which sets the kart to enable, drive and kill states respectively.
 
 The data length packet can be e1, e2, or e3 which will determine how much data is being sent to the kart.
 
