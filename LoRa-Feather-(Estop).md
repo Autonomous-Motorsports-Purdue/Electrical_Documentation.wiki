@@ -39,3 +39,7 @@ Nearly all pins can do PWM output
 * Pin 4 - used as the radio Reset pin
 
 **The CS Pin (#8) does not have a pullup built in so be sure to set this pin HIGH when not using the radio**
+
+### Other Pins:
+* RST - this is the Reset pin, tie to ground to manually reset the AVR, as well as launch the bootloader manually
+* ARef - the analog reference pin. Normally the reference voltage is the same as the chip logic voltage (3.3V) but if you need an alternative analog reference, connect it to this pin and select the external AREF in your firmware. Can't go higher than 3.3V!
