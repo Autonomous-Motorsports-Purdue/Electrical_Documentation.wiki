@@ -7,6 +7,8 @@ Electrical Theory Overview
 
 The first stage of the amplifier is a low pass filter that will average the voltage from the PWM signal from the MCU to make it appear as if it is an analog waveform from 0 to 3.3v.
 
+![PWM](https://www.pjrc.com/teensy/td_pulse_3.png)
+
 The next stage is to bring this pseudo-analog 0 to 3.3v throttle control signal to the 0 - 12v level that is needed for the motor controller.  This is a standard non-inverting amplifier which will give a gain of 1 + Rf/R2.
 
 ![Amplifier](images/Amplifier.png)
