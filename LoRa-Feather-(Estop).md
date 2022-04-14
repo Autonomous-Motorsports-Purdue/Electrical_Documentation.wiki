@@ -10,7 +10,7 @@ The Feather LoRa module is great for small data packet transmission over a large
 
 ### Power Pins:
 * GND - Common ground for all power and logic
-* BAT - Positive voltage to/from the JST jack (for optional Lipoly battery)
+* BAT - Positive voltage to/from the JST jack (for optional lipoly battery)
 * USB - Positive voltage to/from micro USB jack
 * EN - 3.3V regulator's enable pin. It's pulled up, so connect to ground to disable the 3.3V regulator
 * 3V - output from the 3.3V regulator, it can supply 500mA peak
@@ -21,8 +21,20 @@ All pins can be interrupt inputs
 Nearly all pins can do PWM output
 * Pin 0/RX - GPIO #0, also receive (input) pin for Serial1 (hardware UART), also can be analog input
 * Pin 1/TX - GPIO #1, also transmit (output) pin for Serial1, also can be analog input
-* Pin 20/SDA - GPIO 
-
-
-
-
+* Pin 20/SDA - GPIO #20, also the I2C (Wire) data pin. There's no pull up on this pin by default so when using with I2C, you may need a 2.2K-10K pullup.
+* Pin 21/SCL - GPIO #21, also the I2C (Wire) clock pin. There's no pull up on this pin by default so when using with I2C, you may need a 2.2K-10K pullup.
+* Pin 5 - GPIO #5
+* Pin 6 - GPIO #6
+* Pin 9 - GPIO #9, also analog input A7. This analog input is connected to a voltage divider for the lipoly battery so be aware that this pin naturally 'sits' at around 2VDC due to the resistor divider
+* Pin 10 - GPIO #10
+* Pin 11 - GPIO #11
+* Pin 12 - GPIO #12
+* Pin 13 - GPIO #13 and is connected to the red LED next to the USB jack
+* A0 - This pin is analog input A0 but is also an analog output due to having a DAC (digital-to-analog converter). You can set the raw voltage to anything from 0 to 3.3V, unlike PWM outputs this is a true analog output
+* A1 to A5 - These are each analog input as well as digital I/O pins.
+* SCK/MOSI/MISO (GPIO 24/23/22)- These are the hardware SPI pins, you can use them as everyday GPIO pins (but recommend keeping them free as they are best used for hardware SPI connections for high speed.
+### Radio Module pins:
+* Pin 8 - used as the radio CS (Chip Select) pin
+* Pin 3 - used as the radio GPIO0 / IRQ (interrupt request) pin
+* Pin 4 - used as the radio Reset pin
+**The CS Pin (#8) does not have a pullup built in so be sure to set this pin HIGH when not using the radio**
