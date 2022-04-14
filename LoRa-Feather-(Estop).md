@@ -37,4 +37,5 @@ Nearly all pins can do PWM output
 * Pin 8 - used as the radio CS (Chip Select) pin
 * Pin 3 - used as the radio GPIO0 / IRQ (interrupt request) pin
 * Pin 4 - used as the radio Reset pin
+
 **The CS Pin (#8) does not have a pullup built in so be sure to set this pin HIGH when not using the radio**
